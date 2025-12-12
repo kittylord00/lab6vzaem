@@ -1,0 +1,24 @@
+.root {
+    -fx-background-color: lightskyblue
+}
+
+.button {
+    -fx-background-color: grey;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12 3 16;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color:
+        linear-gradient(to bottom, grey, #D3D3D3);
+}
+
+
+.button:pressed {
+    -fx-translate-y: 1px;
+}
